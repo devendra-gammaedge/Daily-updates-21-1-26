@@ -1,0 +1,1 @@
+{"version":3,"file":"authware.d.ts","sourceRoot":"","sources":["../../src/middleware/authware.ts"],"names":[],"mappings":"AACA,OAAO,KAAK,EAAE,OAAO,EAAE,QAAQ,EAAE,YAAY,EAAE,MAAM,SAAS,CAAC;AAE/D,QAAA,MAAM,OAAO,GAAU,KAAK,OAAO,EAAE,KAAK,QAAQ,EAAE,MAAM,YAAY,4DAcrE,CAAA;AAED,eAAe,OAAO,CAAC"}
